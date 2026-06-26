@@ -35,7 +35,7 @@ export const summary =
 
 /** Headline stats rendered in the hero's pipeline strip */
 export const heroStats = [
-  { label: "Years Experience", value: "8+" },
+  { label: "Years Experience", value: "9+" },
   { label: "Scripts Automated", value: "5,138+" },
   { label: "Manual Effort Cut", value: "80%" },
   { label: "Client Engagements", value: "6" },
@@ -53,15 +53,15 @@ export const skillGroups = [
   },
   {
     category: "Testing Types",
-    items: ["Functional", "System", "Regression", "Integration", "SIT", "End-to-End", "Smoke"],
+    items: ["Functional", "Regression", "Integration", "SIT", "End-to-End", "Smoke"],
   },
   {
     category: "Technologies",
-    items: ["SAP Fiori", "Oracle ERP", "Mainframe", "Desktop Applications"],
+    items: ["Oracle ERP", "Mainframe", "Desktop Applications", "SAP Fiori"],
   },
   {
     category: "Framework & Process",
-    items: ["Automation Framework Design", "CI/CD Integration", "Test Planning", "Defect Management"],
+    items: ["Test Planning", "Defect Management"],
   },
   {
     category: "Payment Applications",
@@ -223,23 +223,23 @@ export const caseStudies = [
   {
     client: "Iron Mountain",
     role: "Quality Engineering Specialist",
-    tools: "Tosca · qTest · GitLab",
+    tools: "Tosca · qTest · GitLab · Oracle ERP",
     outcome: "5,138-script regression pack, rolled out to 16 countries",
     duration: "Apr 2020 – Mar 2023",
   },
   {
     client: "ITV",
-    role: "Offshore Test Lead",
+    role: "Quality Engineering Specialist",
     tools: "Tosca · JIRA · Oracle ERP",
     outcome: "Led quarterly patch certification across environments",
     duration: "Apr 2023 – May 2023",
   },
   {
     client: "Underwriters Laboratories",
-    role: "Offshore Test Lead",
+    role: "Quality Engineering Specialist",
     tools: "Tosca · Oracle HCM",
-    outcome: "100+ scripts automated lead India & Philippines teams",
-    duration: "May 2023 – Sep 2023",
+    outcome: "100+ scripts automated and led India & Philippines teams",
+    duration: "Jun 2023 – Sep 2023",
   },
 ];
 
